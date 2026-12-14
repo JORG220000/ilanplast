@@ -131,3 +131,22 @@ form.addEventListener('change',function(e){if(e.target.type==='radio'&&step<N){s
 $('#qreset').addEventListener('click',function(){form.reset();step=1;mould.classList.remove('open');fillTo(0);form.hidden=false;$('#qdone').hidden=true;show()});
 show();fillTo(0);
 })();
+(function(){
+  var copy=document.getElementById('qcopy'), summary=document.getElementById('qsum');
+  copy.onclick=async function(){
+    var lines=Array.from(summary.querySelectorAll('dt'),function(dt){
+      return dt.textContent+': '+dt.nextElementSibling.textContent;
+    });
+    try {
+      await navigator.clipboard.writeText(lines.join('\n'));
+      copy.textContent='Скопировано';
+    } catch(e) {
+      window.getSelection().selectAllChildren(summary);
+      copy.textContent='Скопируйте выделенный текст';
+    }
+  };
+  document.getElementById('qreset').addEventListener('click',function(){
+    summary.replaceChildren();
+    copy.textContent='Скопировать заявку';
+  });
+})();
