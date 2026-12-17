@@ -8,14 +8,7 @@
 <meta name="description" content="ИЛАН-ПЛАСТ, Воронеж: литьё пластмасс под давлением с 2004 года, автосветотехника для ГАЗ и ЛиАЗ, хозтовары оптом, изготовление и ремонт пресс-форм, металлообработка, переработка вторичных полимеров.">
 <link rel="icon" href="img/logo.png">
 <style>
-@font-face{font-family:Chiron;font-weight:200 900;font-display:swap;src:url(fonts/chiron-cyrillic.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
-@font-face{font-family:Chiron;font-weight:200 900;font-display:swap;src:url(fonts/chiron-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:Chiron;font-weight:200 900;font-display:swap;src:url(fonts/chiron-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
-@font-face{font-family:Seed;font-weight:400;font-display:swap;src:url(fonts/lineseed-cyrillic-400.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
-@font-face{font-family:Seed;font-weight:400;font-display:swap;src:url(fonts/lineseed-latin-400.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:Seed;font-weight:700;font-display:swap;src:url(fonts/lineseed-cyrillic-700.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
-@font-face{font-family:Seed;font-weight:700;font-display:swap;src:url(fonts/lineseed-latin-700.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-
+@font-face{font-family:Golos;src:url(fonts/Golos.ttf) format("truetype");font-weight:400 900;font-display:swap}
 :root{
   --paper:#ffffff;
   --plast:#eef0ee;     /* матовый полипропилен */
@@ -31,8 +24,8 @@
   --steel-2:#262b33;
   --r:18px;
   --g:18px;
-  --head:"Chiron",system-ui,sans-serif;
-  --text:"Seed",system-ui,sans-serif;
+  --head:"Golos",system-ui,sans-serif;
+  --text:"Golos",system-ui,sans-serif;
 }
 *{box-sizing:border-box}
 [hidden]{display:none!important}
@@ -48,7 +41,6 @@ p{margin:0 0 1em}
 section{overflow-x:clip}
 .sec{padding:96px 0}
 .kick{display:inline-flex;align-items:center;gap:10px;font:700 13px/1 var(--text);letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin-bottom:18px}
-.kick::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--melt);box-shadow:0 0 0 4px rgba(255,106,26,.18)}
 .lead{font-size:19px;color:var(--muted);max-width:720px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;border:0;font:700 17px/1 var(--text);text-decoration:none;cursor:pointer;transition:transform .15s,background .15s,box-shadow .15s}
 .btn svg{width:20px;height:20px;flex:none}
@@ -71,53 +63,6 @@ section{overflow-x:clip}
 .burger{display:none;margin-left:auto;width:46px;height:46px;border-radius:50%;border:0;background:var(--plast);cursor:pointer}
 .burger svg{width:22px;height:22px}
 
-/* первый экран */
-.hero{padding:56px 0 40px;background:linear-gradient(180deg,var(--plast),#fff 85%)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:48px;align-items:center}
-.hero h1{font-size:clamp(34px,4.3vw,60px);font-weight:800}
-.hero h1 em{font-style:normal;color:var(--blue)}
-.hero .lead{margin-bottom:28px}
-.hero-btns{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.hero-meta{display:flex;gap:18px;align-items:center;margin-top:30px}
-.stamp{width:96px;height:96px;flex:none}
-.stamp text{font-family:var(--head)}
-.hero-meta p{margin:0;font-size:15px;color:var(--muted);max-width:360px}
-.hero-meta b{color:var(--ink)}
-.hero-ph{margin:0;position:relative;border-radius:28px;overflow:hidden;box-shadow:0 30px 60px -36px rgba(20,23,27,.55)}
-.hero-ph img{width:100%;aspect-ratio:16/11;object-fit:cover}
-.hero-ph figcaption{position:absolute;left:14px;bottom:14px;right:14px;display:flex;gap:8px;flex-wrap:wrap}
-.tag{display:inline-block;background:rgba(255,255,255,.92);border-radius:999px;padding:7px 13px;font-size:13px;font-weight:700}
-
-/* литниковая система — направления */
-.napr{padding:80px 0 96px}
-.napr-hd{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:12px}
-.napr-hd p{max-width:420px;color:var(--muted);margin:0}
-.tree{position:relative;padding-top:92px;--cols:6}
-.nozzle{position:absolute;left:50%;top:0;transform:translateX(-50%);width:62px;height:70px}
-.nozzle .cone{position:absolute;left:0;right:0;top:0;height:30px;background:var(--steel);clip-path:polygon(0 0,100% 0,62% 100%,38% 100%);border-radius:6px 6px 0 0}
-.nozzle .sprue{position:absolute;left:50%;top:28px;width:14px;height:44px;margin-left:-7px;background:var(--plate);border-radius:0 0 4px 4px;overflow:hidden}
-.nozzle .sprue i,.runner i,.gate i{position:absolute;inset:0;background:linear-gradient(90deg,var(--melt),var(--melt-l));transition:transform .5s cubic-bezier(.4,0,.2,1)}
-.nozzle .sprue i{transform:scaleY(0);transform-origin:top;background:linear-gradient(180deg,var(--melt-l),var(--melt))}
-.nozzle span{position:absolute;left:100%;top:4px;margin-left:10px;font-size:12px;font-weight:700;color:var(--muted);white-space:nowrap;text-transform:uppercase;letter-spacing:.08em}
-.runner{position:absolute;top:66px;height:14px;left:calc((100% - 5*var(--g))/12);right:calc((100% - 5*var(--g))/12);background:var(--plate);border-radius:7px;overflow:hidden}
-.runner i{transform:scaleX(0);transform-origin:center;transition-duration:.8s;transition-delay:.45s}
-.cavs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:var(--g);list-style:none;margin:0;padding:0}
-.cav{position:relative;display:block;text-decoration:none;--d:0}
-.gate{position:absolute;left:50%;top:-14px;width:10px;height:14px;margin-left:-5px;background:var(--plate);overflow:hidden}
-.gate i{transform:scaleY(0);transform-origin:top;transition-duration:.25s;transition-delay:calc(1.1s + var(--d)*.18s)}
-.cav-in{position:relative;display:block;border-radius:20px;background:var(--plate);padding:8px;box-shadow:inset 0 2px 0 rgba(0,0,0,.06)}
-.cav-in img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;filter:grayscale(1) contrast(.9) brightness(1.08);opacity:.35;transition:filter .9s,opacity .9s;transition-delay:calc(1.6s + var(--d)*.18s)}
-.cav-in .mlt{position:absolute;inset:8px;border-radius:14px;background:radial-gradient(circle at 50% 0,var(--melt-l),var(--melt) 70%);opacity:0;pointer-events:none}
-.cav b{display:block;font:700 18px/1.2 var(--head);margin:14px 4px 4px}
-.cav small{display:block;font-size:14px;line-height:1.4;color:var(--muted);margin:0 4px}
-.cav:hover .cav-in{background:#d6dbde}
-.tree.go .nozzle .sprue i{transform:none}
-.tree.go .runner i{transform:none}
-.tree.go .gate i{transform:none}
-.tree.go .cav-in img{filter:none;opacity:1}
-.tree.go .cav-in .mlt{animation:fill 1.5s ease-out calc(1.25s + var(--d)*.18s) both}
-@keyframes fill{0%{opacity:0;clip-path:inset(0 0 100% 0)}35%{opacity:.92;clip-path:inset(0 0 0 0)}100%{opacity:0;clip-path:inset(0 0 0 0)}}
-
 /* цифры */
 .facts{background:var(--ink);color:#fff;padding:56px 0}
 .facts .wrap{display:grid;grid-template-columns:minmax(0,2fr) repeat(5,minmax(0,1fr));gap:12px}
@@ -138,15 +83,13 @@ section{overflow-x:clip}
 .tl{list-style:none;margin:28px 0 0;padding:0;position:relative}
 .tl::before{content:"";position:absolute;left:11px;top:8px;bottom:8px;width:2px;background:var(--line)}
 .tl li{position:relative;padding:0 0 18px 42px}
-.tl li::before{content:"";position:absolute;left:4px;top:5px;width:16px;height:16px;border-radius:50%;background:#fff;border:2px solid var(--blue)}
-.tl li:last-child::before{background:var(--melt);border-color:var(--melt);box-shadow:0 0 0 6px rgba(255,106,26,.2)}
 .tl b{font:800 18px/1 var(--head);color:var(--blue);display:block;margin-bottom:4px}
 .tl span{font-size:16px}
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 24px}
 .tab{border:0;background:var(--plast);border-radius:999px;padding:12px 18px;font:700 15px/1 var(--text);cursor:pointer;color:var(--ink)}
 .tab sup{font-weight:400;color:var(--muted);margin-left:4px}
-.tab[aria-selected="true"]{background:var(--ink);color:#fff}
-.tab[aria-selected="true"] sup{color:#aab}
+.tab[aria-pressed="true"]{background:var(--ink);color:#fff}
+.tab[aria-pressed="true"] sup{color:#aab}
 .grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .card{border-radius:var(--r);background:var(--plast);padding:12px 12px 16px;display:flex;flex-direction:column;border:0;text-align:left;font:inherit;color:inherit;cursor:pointer}
 .card .ci{background:#fff;border-radius:12px;aspect-ratio:4/3;display:grid;place-items:center;overflow:hidden;margin-bottom:12px}
@@ -157,8 +100,6 @@ section{overflow-x:clip}
 .serv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:64px}
 .srv{border:2px solid var(--line);border-radius:var(--r);padding:12px 12px 20px;display:flex;flex-direction:column}
 .srv img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%;margin-bottom:14px}
-.srv .ico{aspect-ratio:16/10;border-radius:12px;background:var(--plast);display:grid;place-items:center;margin-bottom:14px}
-.srv .ico svg{width:70px;height:70px}
 .srv h3{font-size:19px;margin:0 6px 8px}
 .srv p,.srv ul{font-size:15px;line-height:1.45;margin:0 6px 8px;color:var(--muted)}
 .srv ul{padding-left:18px}
@@ -180,9 +121,6 @@ section{overflow-x:clip}
 .good .k{font-size:14px;color:var(--muted);margin:0 4px 8px}
 .good .dims{font-size:14px;font-weight:700;margin:0 4px 10px}
 .good p{font-size:14px;line-height:1.4;color:var(--muted);margin:0 4px 12px}
-.ruler{margin:auto 4px 0;font-size:12px;color:var(--muted)}
-.ruler .bar{height:10px;border-radius:5px;background:repeating-linear-gradient(90deg,var(--ink) 0 1px,transparent 1px 8px),var(--plast);background-size:auto,100%;position:relative;margin-top:4px;overflow:hidden}
-.ruler .bar i{position:absolute;left:0;top:0;bottom:0;background:var(--blue);border-radius:5px;opacity:.85}
 .hoz-note{display:flex;gap:28px;flex-wrap:wrap;margin-top:28px;font-size:15px;color:var(--muted)}
 .hoz-note b{color:var(--ink)}
 
@@ -206,8 +144,6 @@ section{overflow-x:clip}
 .mach b{font:700 15px/1 var(--head)}
 .ul-check{list-style:none;padding:0;margin:0 0 1em}
 .ul-check li{position:relative;padding-left:30px;margin-bottom:10px}
-.ul-check li::before{content:"";position:absolute;left:0;top:6px;width:16px;height:16px;border-radius:5px;background:var(--blue);clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
-.ul-check li::after{content:"";position:absolute;left:5px;top:9px;width:6px;height:9px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
 
 /* пресс-формы — стальной блок */
 .forms{background:var(--steel);color:#e8ecef}
@@ -222,7 +158,6 @@ section{overflow-x:clip}
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;counter-reset:s;list-style:none;padding:0;margin:0 0 64px}
 .steps li{position:relative;background:linear-gradient(160deg,#2c323b,#22272e);border-radius:20px;padding:22px 22px 24px 22px;border:1px solid #333a44}
 .steps li::before{counter-increment:s;content:"0" counter(s);display:block;font:800 40px/1 var(--head);color:transparent;-webkit-text-stroke:1.5px var(--melt-l);margin-bottom:14px}
-.steps li::after{content:"";position:absolute;right:18px;top:22px;width:22px;height:22px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#8f9aa6,#4a535e);box-shadow:inset 0 0 0 3px #3b434d}
 .steps b{display:block;font:700 18px/1.25 var(--head);margin-bottom:6px;color:#fff}
 .steps span{font-size:15px;color:#b4bcc5;line-height:1.45}
 .tech{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
@@ -283,47 +218,6 @@ section{overflow-x:clip}
 .partners{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .partners span{border:2px solid var(--line);border-radius:999px;padding:8px 14px;font-weight:700;font-size:14px}
 
-/* квиз */
-.quiz{background:var(--blue);color:#fff}
-.quiz .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:start}
-.quiz .kick{color:#ffd1ad}
-.quiz .lead{color:#cfdbf0}
-.mould{width:100%;max-width:340px;display:block;margin:20px 0 0}
-.mould .half{transition:transform .8s cubic-bezier(.5,0,.2,1)}
-.mould.open .hl{transform:translateX(-34px)}
-.mould.open .hr{transform:translateX(34px)}
-.mould .part{opacity:0;transition:opacity .4s .5s,transform .8s .6s cubic-bezier(.3,1.4,.5,1)}
-.mould.open .part{opacity:1;transform:translateY(16px)}
-.mould .mlt{transform-box:fill-box;transform-origin:bottom;transition:transform .7s cubic-bezier(.4,0,.2,1)}
-.mould.open .mlt{opacity:0;transition:opacity .3s .4s}
-.qbox{background:#fff;color:var(--ink);border-radius:28px;padding:30px;min-height:470px;display:flex;flex-direction:column}
-.qprog{display:flex;gap:6px;margin-bottom:20px}
-.qprog i{flex:1;height:6px;border-radius:3px;background:var(--plate)}
-.qprog i.on{background:var(--melt)}
-.qstep h3{font-size:24px;margin-bottom:6px}
-.qstep .hint{font-size:14px;color:var(--muted);margin-bottom:18px}
-.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.opt{position:relative}
-.opt input{position:absolute;opacity:0;inset:0;cursor:pointer}
-.opt span{display:flex;align-items:center;min-height:56px;padding:12px 16px 12px 44px;border-radius:14px;background:var(--plast);font-weight:700;font-size:16px;line-height:1.25;position:relative;cursor:pointer}
-.opt span::before{content:"";position:absolute;left:14px;top:50%;width:18px;height:18px;margin-top:-9px;border-radius:50%;border:2px solid #9aa3ad;background:#fff}
-.opt input:checked+span{background:#e3ecf9;box-shadow:inset 0 0 0 2px var(--blue)}
-.opt input:checked+span::before{border:6px solid var(--blue)}
-.opt input:focus-visible+span{outline:3px solid var(--melt);outline-offset:2px}
-.fld{display:block;margin-bottom:12px}
-.fld span{display:block;font-size:14px;font-weight:700;margin-bottom:6px}
-.fld input,.fld textarea{width:100%;font:400 16px/1.4 var(--text);padding:14px 16px;border-radius:14px;border:2px solid var(--line);background:#fff;color:var(--ink)}
-.fld input:focus,.fld textarea:focus{border-color:var(--blue);outline:0}
-.consent{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.4;margin:6px 0 4px}
-.consent input{width:22px;height:22px;flex:none;margin:0;accent-color:var(--blue)}
-.qnav{display:flex;justify-content:space-between;gap:10px;margin-top:auto;padding-top:22px}
-.qnav .btn{min-height:50px}
-.qerr{color:#c2410c;font-size:14px;font-weight:700;margin-top:8px}
-.qdone h3{font-size:26px}
-.qdone dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;font-size:15px;background:var(--plast);border-radius:16px;padding:16px 18px}
-.qdone dt{color:var(--muted)}.qdone dd{margin:0;font-weight:700}
-.qdone .qnav{flex-wrap:wrap}.qdone dd{overflow-wrap:anywhere}.qdone p a{text-decoration:underline}
-
 /* контакты */
 .cont .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
 .cc{background:var(--plast);border-radius:var(--r);padding:22px}
@@ -361,24 +255,7 @@ dialog.lb p{color:var(--muted);font-size:15px;margin:0 0 14px}
   .nav a{font-size:17px;padding:12px}
   .burger{display:grid;place-items:center}
   .hphone{display:none}
-  /* литник — вертикально */
-  .tree{padding-top:0;padding-left:52px}
-  .nozzle{left:0;top:0;transform:none;width:44px;height:40px}
-  .nozzle .cone{height:22px}
-  .nozzle .sprue{top:20px;height:24px}
-  .nozzle span{display:none}
-  .runner{left:15px;right:auto;top:40px;bottom:58px;width:14px;height:auto}
-  .runner i{transform:scaleY(0);transform-origin:top}
-  .cavs{grid-template-columns:minmax(0,1fr);gap:12px;padding-top:40px}
-  .cav{display:grid;grid-template-columns:110px minmax(0,1fr);gap:4px 14px;align-items:center}
-  .cav .cav-in{grid-row:1/3}
-  .cav b{margin:0;align-self:end}
-  .cav small{margin:0;align-self:start}
-  .gate{left:-23px;top:50%;margin:-5px 0 0;width:23px;height:10px}
-  .gate i{transform:scaleX(0);transform-origin:left;transition-delay:calc(1.1s + var(--n)*.12s)}
-  .cav-in img{transition-delay:calc(1.5s + var(--n)*.12s)}
-  .tree.go .cav-in .mlt{animation-delay:calc(1.2s + var(--n)*.12s)}
-  .two,.avto-top,.forms-top,.lite .two,.metall .two,.vtor .two,.about .two,.quiz .wrap,.hoz-top{grid-template-columns:minmax(0,1fr)!important}
+    .two,.avto-top,.forms-top,.lite .two,.metall .two,.vtor .two,.about .two,.hoz-top{grid-template-columns:minmax(0,1fr)!important}
   .draw{grid-template-columns:minmax(0,1fr)}
 }
 @media (max-width:760px){
@@ -388,18 +265,6 @@ dialog.lb p{color:var(--muted);font-size:15px;margin:0 0 14px}
   .hdr .wrap{height:64px}
   .nav{top:64px}
   .logo img{width:140px}
-  .hero{padding:28px 0 32px}
-  .hero .wrap{display:flex;flex-direction:column;gap:0;align-items:stretch}
-  .hero-text{display:contents}
-  .hero .kick{order:1}
-  .hero h1{order:2;font-size:32px}
-  .hero-ph{order:3;margin:6px 0 22px;border-radius:20px}
-  .hero .lead{order:4;font-size:17px}
-  .hero-btns{order:5}
-  .hero-btns .btn{flex:1 1 100%}
-  .hero-meta{order:6}
-  .napr-hd{display:block}
-  .napr-hd p{margin-top:8px}
   .facts .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
   .fact-detal,.facts .fact:last-child{grid-column:1/-1}
   .grid4,.serv{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
@@ -414,8 +279,6 @@ dialog.lb p{color:var(--muted);font-size:15px;margin:0 0 14px}
   .adv,.gran{grid-template-columns:minmax(0,1fr)}
   .draw .tc{grid-template-columns:minmax(0,1fr)}
   .opts{grid-template-columns:minmax(0,1fr)}
-  .qbox{padding:22px 18px;border-radius:22px}
-  .mould{max-width:220px;margin:16px auto 0}
   .cont .grid{grid-template-columns:minmax(0,1fr)}
   .mbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--line)}
   .mbar .btn{min-height:50px;font-size:16px;padding:0 12px}
@@ -424,7 +287,7 @@ dialog.lb p{color:var(--muted);font-size:15px;margin:0 0 14px}
   *,*::before,*::after{transition:none!important;animation:none!important}
 }
 </style>
-<script src="theme.js"></script><link rel="stylesheet" href="theme.css"></head>
+<script src="theme.js"></script><link rel="stylesheet" href="theme.css"><link rel="stylesheet" href="design.css?v=3"></head>
 <body>
 
 <header class="hdr">
@@ -455,57 +318,41 @@ dialog.lb p{color:var(--muted);font-size:15px;margin:0 0 14px}
 </header>
 
 <main id="top">
-<section class="hero">
+
+<section class="intro">
   <div class="wrap">
-    <div class="hero-text">
-      <div class="kick">Завод в Воронеже · с 2004 года</div>
-      <h1>Литьё пластмасс под давлением и <em>пресс-формы</em> в Воронеже</h1>
-      <p class="lead">Автосветотехника для заводов ГАЗ и ЛиАЗ, хозтовары оптом, изготовление и ремонт пресс-форм, металлообработка. Детали весом от 0,5 г до 3 кг — от 3D-модели до готового изделия, в том числе на ваших пресс-формах.</p>
-      <div class="hero-btns">
-        <a class="btn btn-p" href="#raschet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M8 7h8M8 11h2M12 11h2M16 11h0M8 15h2M12 15h2M8 18h2M12 18h4"/></svg>Рассчитать заказ</a>
-        <a class="btn btn-o" href="tel:+74732255666"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>+7 (473) 22-55-666</a>
+    <div class="intro-head">
+      <div><p class="eyebrow">Воронеж &nbsp; / &nbsp; С 2004 года</p>
+        <h1>Литьё пластмасс<br>и пресс-формы</h1>
       </div>
-      <div class="hero-meta">
-        <svg class="stamp" viewBox="0 0 100 100" role="img" aria-label="Датировщик пресс-формы: с 2004 года">
-          <circle cx="50" cy="50" r="47" fill="var(--plate)"/>
-          <circle cx="50" cy="50" r="40" fill="none" stroke="#b9c0c6" stroke-width="1"/>
-          <g font-size="8" font-weight="700" fill="#59616a" text-anchor="middle" id="stampnums"></g>
-          <path d="M50 50 L50 20" stroke="var(--melt)" stroke-width="5" stroke-linecap="round"/>
-          <path d="M43 26 L50 14 L57 26Z" fill="var(--melt)"/>
-          <circle cx="50" cy="50" r="15" fill="#fff"/>
-          <text x="50" y="56" font-size="16" font-weight="800" text-anchor="middle" fill="#14171b">04</text>
-        </svg>
-        <p><b>С 2004 года</b> на рынке пластмасс России. Своя площадка в мкр. Никольское: 3000 м² производства и около 2500 м² склада.</p>
+      <div class="intro-copy">
+        <p>Проектируем оснастку, отливаем детали от 0,5 г до 3 кг и собираем готовые изделия для серийных поставок.</p>
+        <a class="btn btn-p" href="#raschet">Оставить заявку <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+        <a class="more" href="#napr">Направления</a>
       </div>
     </div>
-    <figure class="hero-ph">
-      <img src="img/hero.webp" width="1279" height="761" alt="Цех литья под давлением ИЛАН-ПЛАСТ: ряд термопластавтоматов">
-      <figcaption><span class="tag">Цех литья под давлением</span><span class="tag">70 сотрудников</span></figcaption>
-    </figure>
+    <img class="plant" src="img/hero.webp" alt="Линия термопластавтоматов в цехе ИЛАН-ПЛАСТ" width="1279" height="761" fetchpriority="high">
   </div>
 </section>
-
-<section class="napr" id="napr">
-  <div class="wrap">
-    <div class="napr-hd">
-      <div><div class="kick">Направления</div><h2>Одна литниковая система — шесть направлений</h2></div>
-      <p>Расплав идёт по каналам в каждую полость пресс-формы. Так и у нас: одно производство с замкнутым циклом — от литья деталей до сборки сложных узлов.</p>
+<section class="sec directions" id="napr">
+ <div class="wrap">
+  <h2>Наше производство включает шесть направлений</h2>
+  <div class="division">
+    <div class="division-list">
+      <button type="button" aria-controls="division-view" aria-pressed="true" data-id="avto" data-img="img/l20.webp" data-description="Плафоны и фонари на конвейер ГАЗ и ЛиАЗ"><span>01</span><b>Автосветотехника</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button>
+      <button type="button" aria-controls="division-view" aria-pressed="false" data-id="hoz" data-img="img/t13.webp" data-description="Вешалки, вёдра, тазы, корзинки, аптечки"><span>02</span><b>Хозтовары оптом</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button>
+      <button type="button" aria-controls="division-view" aria-pressed="false" data-id="lite" data-img="img/ceh.webp" data-description="Детали 0,5 г – 3 кг, PP, PE, PMMA, ABS"><span>03</span><b>Литьё под давлением</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button>
+      <button type="button" aria-controls="division-view" aria-pressed="false" data-id="formy" data-img="img/pf1.webp" data-description="Изготовление, ремонт, наплавка MicroSpot"><span>04</span><b>Пресс-формы</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button>
+      <button type="button" aria-controls="division-view" aria-pressed="false" data-id="metall" data-img="img/gaiki.webp" data-description="Токарные, фрезерные работы, оси ГОСТ 9650-80"><span>05</span><b>Металлообработка</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button>
+      <button type="button" aria-controls="division-view" aria-pressed="false" data-id="vtor" data-img="img/sklad.webp" data-description="Покупаем пластик, перерабатываем в гранулу"><span>06</span><b>Вторичные полимеры</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button>
     </div>
-    <div class="tree" id="tree">
-      <div class="nozzle" aria-hidden="true"><div class="cone"></div><div class="sprue"><i></i></div><span>впрыск</span></div>
-      <div class="runner" aria-hidden="true"><i></i></div>
-      <ul class="cavs">
-        <li><a class="cav" href="#avto" style="--d:2;--n:0"><span class="gate"><i></i></span><span class="cav-in"><img src="img/l20.webp" width="560" height="420" alt="Фонарь габаритный" loading="lazy"><span class="mlt"></span></span><b>Автосветотехника</b><small>Плафоны и фонари на конвейер ГАЗ и ЛиАЗ</small></a></li>
-        <li><a class="cav" href="#hoz" style="--d:1;--n:1"><span class="gate"><i></i></span><span class="cav-in"><img src="img/t13.webp" width="560" height="420" alt="Ведро хозяйственное" loading="lazy"><span class="mlt"></span></span><b>Хозтовары оптом</b><small>Вешалки, вёдра, тазы, корзинки, аптечки</small></a></li>
-        <li><a class="cav" href="#lite" style="--d:0;--n:2"><span class="gate"><i></i></span><span class="cav-in"><img src="img/ceh.webp" width="1280" height="960" alt="Термопластавтомат в цехе" loading="lazy"><span class="mlt"></span></span><b>Литьё под давлением</b><small>Детали 0,5 г – 3 кг, PP, PE, PMMA, ABS</small></a></li>
-        <li><a class="cav" href="#formy" style="--d:0;--n:3"><span class="gate"><i></i></span><span class="cav-in"><img src="img/pf1.webp" width="700" height="700" alt="Формообразующая часть пресс-формы" loading="lazy"><span class="mlt"></span></span><b>Пресс-формы</b><small>Изготовление, ремонт, наплавка MicroSpot</small></a></li>
-        <li><a class="cav" href="#metall" style="--d:1;--n:4"><span class="gate"><i></i></span><span class="cav-in"><img src="img/gaiki.webp" width="900" height="900" alt="Токарные детали" loading="lazy"><span class="mlt"></span></span><b>Металлообработка</b><small>Токарные, фрезерные работы, оси ГОСТ 9650-80</small></a></li>
-        <li><a class="cav" href="#vtor" style="--d:2;--n:5"><span class="gate"><i></i></span><span class="cav-in"><img src="img/sklad.webp" width="1280" height="960" alt="Склад и площадка завода" loading="lazy"><span class="mlt"></span></span><b>Вторичные полимеры</b><small>Покупаем пластик, перерабатываем в гранулу</small></a></li>
-      </ul>
+    <div id="division-view" aria-live="polite">
+      <img src="img/l20.webp" alt="Автосветотехника">
+      <a href="#avto"><span>Плафоны и фонари на конвейер ГАЗ и ЛиАЗ</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
     </div>
   </div>
+ </div>
 </section>
-
 <section class="facts" aria-label="ИЛАН-ПЛАСТ в цифрах">
   <div class="wrap">
     <div class="fact fact-detal"><img src="img/detal.webp" width="259" height="194" alt="Мелкая пластиковая деталь рядом со спичкой" loading="lazy"><div><b>0,5 г – 3 кг</b><span>вес полимерных деталей, которые мы льём</span></div></div>
@@ -538,10 +385,10 @@ dialog.lb p{color:var(--muted);font-size:15px;margin:0 0 14px}
       </div>
     </div>
 
-    <div class="tabs" role="tablist" id="ltabs">
-      <button class="tab" role="tab" aria-selected="true" data-g="plafon">Плафоны<sup>7</sup></button>
-      <button class="tab" role="tab" aria-selected="false" data-g="gabarit">Фонари габаритные<sup>18</sup></button>
-      <button class="tab" role="tab" aria-selected="false" data-g="kontur">Контурно-габаритные<sup>12</sup></button>
+    <div class="tabs" role="group" id="ltabs" aria-label="Виды автосвета">
+      <button class="tab" aria-pressed="true" data-g="plafon">Плафоны<sup>7</sup></button>
+      <button class="tab" aria-pressed="false" data-g="gabarit">Фонари габаритные<sup>18</sup></button>
+      <button class="tab" aria-pressed="false" data-g="kontur">Контурно-габаритные<sup>12</sup></button>
     </div>
     <div class="grid4" id="lgrid"></div>
 
@@ -563,7 +410,7 @@ dialog.lb p{color:var(--muted);font-size:15px;margin:0 0 14px}
         <p>Простой и быстрый способ соединения пластиковых деталей — для пищевой и лёгкой промышленности, радиоэлектроники, электротехники, товаров широкого потребления.</p>
       </div>
       <div class="srv">
-        <div class="ico" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="#0c4da2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="20" width="48" height="28" rx="8"/><path d="M18 34h28M22 28v12M42 28v12"/><circle cx="32" cy="34" r="4" fill="#ff6a1a" stroke="#ff6a1a"/><path d="M26 12l6-6 6 6M32 6v12"/></svg></div>
+        <img src="img/l01.webp" class="assembly" width="560" height="420" alt="Плафон освещения в сборе и открытый корпус с проводкой" loading="lazy">
         <h3>Сборка и проверка</h3>
         <p>Конечная сборка приборов в корпуса после монтажа и проверки печатных плат. Функциональная проверка — по методике и на стендах заказчика.</p>
       </div>
@@ -576,15 +423,15 @@ dialog.lb p{color:var(--muted);font-size:15px;margin:0 0 14px}
     <div class="hoz-top">
       <div>
         <div class="kick">Хозтовары оптом</div>
-        <h2>Товары для дома из полипропилена — со склада</h2>
-        <p class="lead">Товары для дома, сада и хранения. Под заказ или из имеющегося на складе ассортимента — оптом по выгодным ценам. Полоска под фото — размер изделия на общей шкале раздела.</p>
+        <h2>Товары для дома и хранения</h2>
+        <p class="lead">Поставляем оптом со склада в Воронеже и выпускаем партии под заказ.</p>
       </div>
       <div class="mp">
-        <a href="https://www.ozon.ru/brand/ilan-plast-87290537/" target="_blank" rel="noopener"><i style="background:#005bff"></i>Ozon</a>
-        <a href="https://www.wildberries.ru/brands/ilan-plast" target="_blank" rel="noopener"><i style="background:#cb11ab"></i>Wildberries</a>
+        <a href="https://www.ozon.ru/brand/ilan-plast-87290537/" target="_blank" rel="noopener">Ozon</a>
+        <a href="https://www.wildberries.ru/brands/ilan-plast" target="_blank" rel="noopener">Wildberries</a>
       </div>
     </div>
-    <div class="tabs" role="tablist" id="gtabs"></div>
+    <div class="tabs" role="group" id="gtabs" aria-label="Категории хозтоваров"></div>
     <div class="shelf" id="ggrid"></div>
     <div class="hoz-note"><span><b>Отгрузка:</b> пн–пт, 8:00–17:00</span><span><b>Опт:</b> цены и наличие — по телефону <a href="tel:+74732071500">+7 (473) 207-15-00</a>, доб. 1005</span></div>
   </div>
@@ -604,10 +451,10 @@ dialog.lb p{color:var(--muted);font-size:15px;margin:0 0 14px}
           <li>Сырьё в первичной и во вторичной форме</li>
         </ul>
         <div class="gran">
-          <div class="gr"><span class="pel" style="--c:#e8e3d3"><i></i><i></i><i></i><i></i><i></i><i></i></span><div><b>PP</b><span>полипропилен</span></div></div>
-          <div class="gr"><span class="pel" style="--c:#cfe0e8"><i></i><i></i><i></i><i></i><i></i><i></i></span><div><b>PE</b><span>полиэтилен</span></div></div>
-          <div class="gr"><span class="pel" style="--c:#bfe3ff"><i></i><i></i><i></i><i></i><i></i><i></i></span><div><b>PMMA</b><span>акрил, оргстекло</span></div></div>
-          <div class="gr"><span class="pel" style="--c:#3b4049"><i></i><i></i><i></i><i></i><i></i><i></i></span><div><b>ABS</b><span>АБС-пластик</span></div></div>
+          <div class="gr"><div><b>PP</b><span>полипропилен</span></div></div>
+          <div class="gr"><div><b>PE</b><span>полиэтилен</span></div></div>
+          <div class="gr"><div><b>PMMA</b><span>акрил, оргстекло</span></div></div>
+          <div class="gr"><div><b>ABS</b><span>АБС-пластик</span></div></div>
         </div>
       </div>
       <div class="lite-ph">
@@ -719,7 +566,7 @@ dialog.lb p{color:var(--muted);font-size:15px;margin:0 0 14px}
     <div class="two">
       <div>
         <div class="kick">Металлообработка</div>
-        <h2>Металл — в том же цехе, что и пластик</h2>
+        <h2>Обработка металла по чертежам</h2>
         <p class="lead">Изготавливаем валы, оси, шестерни, конвейеры и металлоконструкции, обрабатываем детали и заготовки.</p>
         <ul class="ops">
           <li>Токарные работы</li><li>Токарная обработка длинных валов</li><li>Расточная операция</li><li>Фрезерные работы</li><li>Продольно-строгальная операция</li><li>Зубофрезерные работы</li><li>Зубодолбёжная операция</li><li>Долбёжная операция</li><li>Плоскошлифовальная операция</li><li>Сверлильная операция</li><li>Наплавка</li><li>Сварочная операция</li><li>Слесарные работы по металлу</li><li>Конвейеры и транспортёры</li><li>Металлоконструкции</li><li>Шестерни</li><li>Валы</li><li>Оси</li><li>Цветное литьё</li><li>Обработка деталей и заготовок</li>
@@ -798,100 +645,23 @@ dialog.lb p{color:var(--muted);font-size:15px;margin:0 0 14px}
   </div>
 </section>
 
-<section class="sec quiz" id="raschet">
-  <div class="wrap">
-    <div>
-      <div class="kick">Расчёт за 5 шагов</div>
-      <h2>Рассчитаем ваш заказ</h2>
-      <p class="lead">Ответьте на пять вопросов и отправьте готовую заявку по электронной почте для расчёта стоимости и сроков.</p>
-      <svg class="mould" id="mould" viewBox="0 0 220 230" aria-hidden="true">
-        <defs>
-          <linearGradient id="stl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9dee3"/><stop offset="1" stop-color="#8d97a2"/></linearGradient>
-          <clipPath id="cL"><rect x="0" y="0" width="110" height="230"/></clipPath>
-          <clipPath id="cR"><rect x="110" y="0" width="110" height="230"/></clipPath>
-          <clipPath id="cav"><path d="M58 50H162L148 186H72Z"/></clipPath>
-        </defs>
-        <g class="half hl"><path clip-path="url(#cL)" fill-rule="evenodd" fill="url(#stl)" d="M18 18H202V212H18Z M58 50H162L148 186H72Z"/><circle cx="34" cy="34" r="6" fill="#59616a"/><circle cx="34" cy="196" r="6" fill="#59616a"/></g>
-        <g class="half hr"><path clip-path="url(#cR)" fill-rule="evenodd" fill="url(#stl)" d="M18 18H202V212H18Z M58 50H162L148 186H72Z"/><circle cx="186" cy="34" r="6" fill="#59616a"/><circle cx="186" cy="196" r="6" fill="#59616a"/></g>
-        <rect x="104" y="0" width="12" height="52" fill="#3b4049"/>
-        <rect id="sprueMelt" x="106" y="0" width="8" height="52" fill="#ff6a1a" opacity="0"/>
-        <g clip-path="url(#cav)"><rect class="mlt" id="mlt" x="50" y="50" width="120" height="136" fill="#ff6a1a" style="transform:scaleY(0)"/></g>
-        <g class="part"><path d="M58 50H162L148 186H72Z" fill="#1d5fb8" stroke="#fff" stroke-width="2"/><path d="M58 64H162" stroke="#fff" stroke-width="2" opacity=".7"/></g>
-      </svg>
-    </div>
-    <div class="qbox" id="qbox">
-      <div class="qprog" id="qprog"><i></i><i></i><i></i><i></i><i></i></div>
-      <form id="qform" novalidate>
-        <div class="qstep" data-s="1">
-          <h3>Что нужно сделать?</h3>
-          <p class="hint">Шаг 1 из 5</p>
-          <div class="opts">
-            <label class="opt"><input type="radio" name="what" value="Литьё изделий на заказ"><span>Литьё изделий на заказ</span></label>
-            <label class="opt"><input type="radio" name="what" value="Пресс-форма: изготовление"><span>Изготовить пресс-форму</span></label>
-            <label class="opt"><input type="radio" name="what" value="Пресс-форма: ремонт"><span>Отремонтировать пресс-форму</span></label>
-            <label class="opt"><input type="radio" name="what" value="Автосветотехника"><span>Автосветотехника</span></label>
-            <label class="opt"><input type="radio" name="what" value="Хозтовары оптом"><span>Хозтовары оптом</span></label>
-            <label class="opt"><input type="radio" name="what" value="Металлообработка, оси"><span>Металлообработка, оси</span></label>
-          </div>
-        </div>
-        <div class="qstep" data-s="2" hidden>
-          <h3>Что у вас уже есть?</h3>
-          <p class="hint">Шаг 2 из 5</p>
-          <div class="opts">
-            <label class="opt"><input type="radio" name="have" value="3D-модель"><span>3D-модель</span></label>
-            <label class="opt"><input type="radio" name="have" value="Чертёж"><span>Чертёж</span></label>
-            <label class="opt"><input type="radio" name="have" value="Образец изделия"><span>Образец изделия</span></label>
-            <label class="opt"><input type="radio" name="have" value="Своя пресс-форма"><span>Своя пресс-форма</span></label>
-            <label class="opt"><input type="radio" name="have" value="Только идея"><span>Только идея</span></label>
-            <label class="opt"><input type="radio" name="have" value="Выбираю из каталога"><span>Выбираю из каталога</span></label>
-          </div>
-        </div>
-        <div class="qstep" data-s="3" hidden>
-          <h3>Какой объём?</h3>
-          <p class="hint">Шаг 3 из 5</p>
-          <div class="opts">
-            <label class="opt"><input type="radio" name="vol" value="Пробная партия"><span>Пробная партия</span></label>
-            <label class="opt"><input type="radio" name="vol" value="До 1 000 шт."><span>До 1 000 шт.</span></label>
-            <label class="opt"><input type="radio" name="vol" value="1 000 – 10 000 шт."><span>1 000 – 10 000 шт.</span></label>
-            <label class="opt"><input type="radio" name="vol" value="Больше 10 000 шт."><span>Больше 10 000 шт.</span></label>
-            <label class="opt"><input type="radio" name="vol" value="Регулярные поставки"><span>Регулярные поставки</span></label>
-            <label class="opt"><input type="radio" name="vol" value="Пока не знаю"><span>Пока не знаю</span></label>
-          </div>
-        </div>
-        <div class="qstep" data-s="4" hidden>
-          <h3>Когда нужно?</h3>
-          <p class="hint">Шаг 4 из 5</p>
-          <div class="opts">
-            <label class="opt"><input type="radio" name="when" value="Срочно"><span>Срочно</span></label>
-            <label class="opt"><input type="radio" name="when" value="В течение месяца"><span>В течение месяца</span></label>
-            <label class="opt"><input type="radio" name="when" value="1–3 месяца"><span>1–3 месяца</span></label>
-            <label class="opt"><input type="radio" name="when" value="Пока считаем бюджет"><span>Пока считаем бюджет</span></label>
-          </div>
-        </div>
-        <div class="qstep" data-s="5" hidden>
-          <h3>Куда прислать расчёт?</h3>
-          <p class="hint">Шаг 5 из 5</p>
-          <label class="fld"><span>Имя</span><input name="name" autocomplete="name" placeholder="Как к вам обращаться"></label>
-          <label class="fld"><span>Телефон *</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+7 (___) ___-__-__"></label>
-          <label class="fld"><span>Комментарий</span><textarea name="msg" rows="2" placeholder="Изделие, материал, вес детали"></textarea></label>
-          <label class="consent"><input type="checkbox" name="ok"><span>Согласен на обработку персональных данных по <a href="politika.html#soglasie" target="_blank">условиям согласия</a></span></label>
-        </div>
-        <div class="qerr" id="qerr" hidden></div>
-        <div class="qnav">
-          <button type="button" class="btn btn-o" id="qback" hidden>Назад</button>
-          <button type="button" class="btn btn-p" id="qnext" style="margin-left:auto">Дальше</button>
-        </div>
-      </form>
-      <div class="qdone" id="qdone" hidden>
-        <h3>Заявка готова к отправке</h3>
-        <dl id="qsum"></dl>
-        <p>Скопируйте заявку и отправьте её на <a href="mailto:plast36@mail.ru">plast36@mail.ru</a>, чтобы получить расчёт.</p>
-        <div class="qnav"><button type="button" class="btn" id="qcopy">Скопировать заявку</button><button type="button" class="btn btn-o" id="qreset">Пройти заново</button></div>
-      </div>
-    </div>
-  </div>
-</section>
 
+<section class="sec request" id="raschet">
+ <div class="wrap">
+  <div><h2>Заявка на расчёт</h2>
+   <p>Укажите изделие и объём партии. Чертежи или фотографии можно приложить в почтовом приложении перед отправкой.</p>
+   <a href="mailto:plast36@mail.ru">plast36@mail.ru</a>
+  </div>
+  <form id="request">
+   <label>Имя<input name="client" autocomplete="name" maxlength="80"></label>
+   <label>Телефон<input type="tel" name="phone" autocomplete="tel" required maxlength="25"></label>
+   <label class="wide">Что нужно изготовить или поставить?<textarea name="message" rows="4" required maxlength="700"></textarea></label>
+   <label class="wide approval"><input type="checkbox" required><span>Согласен на <a href="https://ilanplast.ru/soglasie-na-obrabotku-personalnykh-dannykh/" target="_blank" rel="noopener">обработку персональных данных</a></span></label>
+   <div class="wide actions"><button class="btn btn-p">Открыть письмо <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button><button type="button" id="copy">Скопировать заявку</button></div>
+   <output class="wide" aria-live="polite"></output>
+  </form>
+ </div>
+</section>
 <section class="sec cont" id="kontakty">
   <div class="wrap">
     <div class="kick">Контакты</div>
@@ -909,7 +679,7 @@ dialog.lb p{color:var(--muted);font-size:15px;margin:0 0 14px}
 <footer class="ftr">
   <div class="wrap">
     <img src="img/logo.png" width="480" height="97" alt="ИЛАН-ПЛАСТ" loading="lazy">
-    <div>© ООО «ИЛАН-ПЛАСТ», Воронеж · <a href="politika.html">Как используются данные</a></div>
+    <div>© ООО «ИЛАН-ПЛАСТ», Воронеж · <a href="politika.html">Как используются данные</a> · <a href="https://ilanplast.ru/privacy/">Политика конфиденциальности</a></div>
   </div>
 </footer>
 
@@ -918,9 +688,9 @@ dialog.lb p{color:var(--muted);font-size:15px;margin:0 0 14px}
   <a class="btn btn-p" href="#raschet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M8 7h8M8 11h2M12 11h2M8 15h2M12 15h2"/></svg>Рассчитать</a>
 </div>
 
-<dialog class="lb" id="lb"><button class="lb-x" id="lbx" aria-label="Закрыть">×</button><img id="lbimg" src="" alt=""><b id="lbt"></b><p id="lbd"></p><a class="btn btn-p" href="#raschet" id="lbbtn">Запросить</a></dialog>
+<dialog class="lb" id="lb"><button class="lb-x" id="lbx" aria-label="Закрыть фотографию" autofocus><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 5L19 19M19 5L5 19"/></svg></button><img id="lbimg" alt=""><b id="lbt"></b><p id="lbd"></p><a class="btn btn-p" href="#raschet" id="lbbtn">Запросить</a></dialog>
 
-<script src="data.js"></script>
-<script src="app.js?v=2"></script>
+<script src="data.js?v=3"></script>
+<script src="app.js?v=3"></script>
 </body>
 </html>
