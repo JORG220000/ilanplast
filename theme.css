@@ -23,7 +23,7 @@
 [data-theme=dark] body{background:var(--paper);color:var(--ink)}
 [data-theme=dark] .info a{color:var(--blue)}
 [data-theme=dark] .hdr{background:rgba(19,23,29,.97)}
-[data-theme=dark] .logo img{background:#fff;border-radius:8px;padding:5px}
+[data-theme=dark] .logo img{filter:invert(1)}
 [data-theme=dark] :is(.nav,.avto,.metall,.qbox,.btn-o,.fld input,.fld textarea,dialog.lb){background:var(--paper);color:var(--ink)}
 [data-theme=dark] :is(.hero,.vtor){background:linear-gradient(var(--plast),var(--paper))}
 [data-theme=dark] :is(.facts,.ftr){background:#0b0f14}
