@@ -106,3 +106,48 @@ output:empty{display:none}
 @media(max-width:370px){.fact-detal{grid-template-columns:56px 1fr}.fact{padding:16px 12px}}
 @media(min-width:1261px) and (max-width:1360px){.facts .wrap{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(min-width:1161px) and (max-width:1260px){.hdr .hphone{display:block;font-size:15px}.hdr .nav a{font-size:13px}}
+
+/* Акценты в стиле технического чертежа */
+:root{--signal:#075be2;--edge:#2675ef}
+:root[data-theme=dark]{--signal:#72c6ff;--edge:#4dbfff}
+.intro h1 span{color:var(--signal)}
+.eyebrow,.kick,.division-list button span,.tabs sup,#ggrid small{
+  font-family:ui-monospace,"Cascadia Mono",Consolas,monospace;
+  font-variant-numeric:tabular-nums;
+}
+.eyebrow,.kick{font-weight:500;letter-spacing:.065em}
+.eyebrow,.division button[aria-pressed=true] span{color:var(--signal)}
+.plant-frame{
+  --cut:clamp(28px,4vw,70px);
+  position:relative;overflow:hidden;background:var(--edge);
+  clip-path:polygon(0 0,calc(100% - var(--cut)) 0,100% var(--cut),100% 100%,0 100%);
+}
+.plant-frame .plant{
+  clip-path:polygon(0 0,calc(100% - var(--cut) - 8px) 0,100% calc(var(--cut) + 8px),100% 100%,0 100%);
+  filter:saturate(.84) contrast(1.05);
+}
+.plant-frame::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(100deg,rgba(8,51,95,.15),rgba(17,117,166,.04));
+}
+.intro .btn-p,.request .btn-p,#division-view a{
+  border-radius:0;background:#0755ce;
+  clip-path:polygon(0 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%);
+}
+:is(.intro,.request) .btn-p:focus-visible,#division-view a:focus-visible{outline:2px solid white;outline-offset:-5px}
+.division button[aria-pressed=true]{color:var(--signal);border-color:var(--edge)}
+.division button[aria-pressed=true] svg{animation:engage .24s ease-out}
+@keyframes engage{from{transform:translateX(-7px);opacity:0}to{transform:none;opacity:1}}
+@media(hover:hover){
+  :is(.intro,.request) .btn-p:hover,#division-view a:hover{background:#0647b0}
+  :is(.intro,.request) .btn-p svg,#division-view a svg{transition:transform .2s ease-out}
+  :is(.intro,.request) .btn-p:hover svg,#division-view a:hover svg{transform:translateX(4px)}
+}
+@media(prefers-reduced-motion:no-preference){
+  .plant-frame::before{
+    content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+    background:linear-gradient(90deg,transparent 0%,rgba(108,210,255,.16) 99%,rgba(159,231,255,.75) 100%);
+    width:16%;transform:translateX(-100%);animation:sweep 1.65s .22s cubic-bezier(.22,.62,.35,1) forwards;
+  }
+  @keyframes sweep{to{transform:translateX(630%)}}
+}
