@@ -109,10 +109,6 @@ section{overflow-x:clip}
 
 /* хозтовары */
 .hoz{background:var(--plast)}
-.hoz-top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:end;margin-bottom:28px}
-.mp{display:flex;gap:10px;flex-wrap:wrap}
-.mp a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;font-size:15px;padding:12px 18px;border-radius:999px;background:#fff}
-.mp a i{width:10px;height:10px;border-radius:3px;display:inline-block}
 .shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
 .good{background:#fff;border-radius:var(--r);padding:12px 12px 16px;display:flex;flex-direction:column}
 .good .ci{aspect-ratio:4/3;display:grid;place-items:center;margin-bottom:10px}
@@ -241,7 +237,7 @@ dialog.lb p{color:var(--muted);font-size:15px;margin:0 0 14px}
   .nav a{font-size:17px;padding:12px}
   .burger{display:grid;place-items:center}
   .hphone{display:none}
-    .two,.avto-top,.forms-top,.lite .two,.metall .two,.vtor .two,.about .two,.hoz-top{grid-template-columns:minmax(0,1fr)!important}
+    .two,.avto-top,.forms-top,.lite .two,.metall .two,.vtor .two,.about .two{grid-template-columns:minmax(0,1fr)!important}
   .draw{grid-template-columns:minmax(0,1fr)}
 }
 @media (max-width:760px){
@@ -273,7 +269,7 @@ dialog.lb p{color:var(--muted);font-size:15px;margin:0 0 14px}
   *,*::before,*::after{transition:none!important;animation:none!important}
 }
 </style>
-<script src="theme.js"></script><link rel="stylesheet" href="theme.css?v=2"><link rel="stylesheet" href="design.css?v=6"></head>
+<script src="theme.js"></script><link rel="stylesheet" href="theme.css?v=3"><link rel="stylesheet" href="design.css?v=7"></head>
 <body>
 
 <header class="hdr">
@@ -412,9 +408,9 @@ dialog.lb p{color:var(--muted);font-size:15px;margin:0 0 14px}
         <h2>Товары для дома и хранения</h2>
         <p class="lead">Поставляем оптом со склада в Воронеже и выпускаем партии под заказ.</p>
       </div>
-      <div class="mp">
-        <a href="https://www.ozon.ru/brand/ilan-plast-87290537/" target="_blank" rel="noopener">Ozon</a>
-        <a href="https://www.wildberries.ru/brands/ilan-plast" target="_blank" rel="noopener">Wildberries</a>
+      <div class="mp" role="group" aria-label="ИЛАН-ПЛАСТ на маркетплейсах">
+        <a href="https://www.ozon.ru/brand/ilan-plast-87290537/" target="_blank" rel="noopener"><img src="img/ozon.png" width="26" height="26" alt="">Ozon</a>
+        <a href="https://www.wildberries.ru/brands/ilan-plast" target="_blank" rel="noopener"><img src="img/wb.png" width="26" height="26" alt="">Wildberries</a>
       </div>
     </div>
     <div class="tabs" role="group" id="gtabs" aria-label="Категории хозтоваров"></div>
@@ -719,6 +715,6 @@ dialog.lb p{color:var(--muted);font-size:15px;margin:0 0 14px}
 <dialog class="lb" id="lb" aria-labelledby="lbt" aria-describedby="lbd"><button class="lb-x" id="lbx" aria-label="Закрыть фотографию" autofocus><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 5L19 19M19 5L5 19"/></svg></button><img id="lbimg" alt=""><b id="lbt"></b><p id="lbd"></p><a class="btn btn-p" href="#raschet" id="lbbtn">Запросить</a></dialog>
 
 <script src="data.js?v=3"></script>
-<script src="app.js?v=6"></script>
+<script src="app.js?v=7"></script>
 </body>
 </html>

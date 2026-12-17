@@ -37,9 +37,8 @@ var G=window.GOODS||[],cats=[],gtabs=$('#gtabs'),ggrid=$('#ggrid');
 var CN={'Вешалки':'Вешалки','Ведра':'Вёдра','Тазы':'Тазы','Корзинки':'Корзинки','Аптечки':'Аптечки'};
 G.forEach(function(x){if(cats.indexOf(x.cat)<0)cats.push(x.cat)});
 function num(v){return String(v).replace('.',',')}
-const groups=['Корзинки','Боксы',...cats.filter(c=>c!=='Корзинки')];
+const groups=['Корзинки',...cats.filter(c=>c!=='Корзинки')];
 function items(c){
-  if(c==='Боксы')return G.filter(x=>['КПК','АПБ','АПМ'].includes(x.a));
   return G.filter(x=>x.cat===c);
 }
 function details(x){

@@ -27,7 +27,7 @@
 [data-theme=dark] :is(.nav,.avto,.metall,.qbox,.btn-o,.fld input,.fld textarea,dialog.lb){background:var(--paper);color:var(--ink)}
 [data-theme=dark] :is(.hero,.vtor){background:linear-gradient(var(--plast),var(--paper))}
 [data-theme=dark] :is(.facts,.ftr){background:#0b0f14}
-[data-theme=dark] :is(.good,.mp a,.cycle li,.buy){background:var(--plast)}
+[data-theme=dark] :is(.good,.cycle li,.buy){background:var(--plast)}
 [data-theme=dark] :is(.good .ci,dialog.lb img){background:#fff;mix-blend-mode:normal;border-radius:12px}
 [data-theme=dark] .tag{color:#14171b}
 [data-theme=dark] :is(.btn-p,.cycle li.fin,.ul-check li::before){background:#1665bf;color:#fff}
