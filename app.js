@@ -48,8 +48,7 @@ function details(x){
 }
 function renderG(c){
   ggrid.innerHTML=items(c).map(x=>{
-    const params=details(x).map(([label,value])=>'<span>'+label+' <strong>'+value+'</strong></span>').join('');
-    return '<button class="good" type="button" data-i="'+G.indexOf(x)+'"><span class="ci"><img src="img/'+x.i+'" width="560" height="420" alt="" loading="lazy"></span><b>'+esc(x.k)+'</b><small>Артикул '+esc(x.a)+'</small><span class="specs">'+params+'</span></button>';
+    return '<button class="good" type="button" aria-haspopup="dialog" data-i="'+G.indexOf(x)+'"><span class="ci"><img src="img/'+x.i+'" width="560" height="420" alt="" loading="lazy"></span><b>'+esc(x.k)+'</b><small>Артикул '+esc(x.a)+'</small></button>';
   }).join('');
 }
 gtabs.innerHTML=groups.map((c,i)=>'<button class="tab" type="button" aria-pressed="'+(!i)+'" data-c="'+c+'">'+(CN[c]||c)+'<sup>'+items(c).length+'</sup></button>').join('');
