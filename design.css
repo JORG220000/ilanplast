@@ -36,9 +36,9 @@ h1{font-size:clamp(52px,6.27vw,93px);letter-spacing:-.039em;line-height:.98;marg
 .kick:before,.tl:before,.tl li:before,.ul-check li:before,.ul-check li:after,.cert svg,.cycle .ar{display:none}
 .tl li,.ul-check li{border-top:1px solid var(--line);padding:12px 0}
 .tl li{display:grid;grid-template-columns:76px 1fr}
-main :is(.gr,.mach,.axle,.partners span,.cert,.srv,.ops li,.steps li,.tc,.buy,.cycle li,.cc,.mp a,.card,.good,.ci,.tab),main section:not(.facts) img{border-radius:3px}
+main :is(.mach,.axle,.partners span,.cert,.srv,.ops li,.steps li,.tc,.buy,.cycle li,.cc,.mp a,.card,.good,.ci,.tab),main section:not(.facts) img{border-radius:3px}
 .cert{grid-template-columns:1fr}
-.cc,.srv,.gr,.cert{background:none;border:0;border-top:1px solid var(--line);padding:20px 0}
+.cc,.srv,.cert{background:none;border:0;border-top:1px solid var(--line);padding:20px 0}
 .srv img{height:auto}
 .srv .assembly{object-fit:contain;background:white;padding:8px}
 .srv :is(h3,p){margin-inline:0}
@@ -151,3 +151,29 @@ output:empty{display:none}
   }
   @keyframes sweep{to{transform:translateX(630%)}}
 }
+
+/* Материалы для литья */
+.gran{gap:clamp(10px,1vw,16px);scroll-margin-top:16px}
+.gr{
+  --x:0%;--y:0%;
+  display:grid;grid-template-rows:auto 1fr;
+  background:var(--plast);
+  clip-path:polygon(0 0,calc(100% - 16px) 0,100% 16px,100% 100%,0 100%);
+}
+.gr::before{
+  content:"";display:block;aspect-ratio:2.45;
+  background:url(img/resins.webp) var(--x) var(--y) / 202% auto no-repeat;
+}
+.gr:nth-child(even){--x:100%}
+.gr:nth-child(n+3){--y:100%}
+.gr>div{padding:14px 16px 16px;position:relative}
+.gr>div::before{content:"";position:absolute;top:-3px;left:0;width:36px;height:3px;background:var(--edge)}
+.gr b{display:block;font:650 23px/1.1 var(--head);letter-spacing:-.03em}
+.gr span{display:block;margin-top:5px;font:400 15px/1.3 var(--text);color:var(--muted)}
+@media(max-width:760px){
+  .gr::before{aspect-ratio:2}
+  .gr>div{padding:12px}
+  .gr b{font-size:20px}
+  .gr span{font-size:13px}
+}
+@media(max-width:355px){.gr>div{padding:10px 8px}.gr span{font-size:12px}}

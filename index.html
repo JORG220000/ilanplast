@@ -127,12 +127,6 @@ section{overflow-x:clip}
 /* литьё */
 .lite .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
 .gran{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:24px 0}
-.gr{border-radius:16px;background:var(--plast);padding:14px 16px;display:flex;gap:14px;align-items:center}
-.gr .pel{display:grid;grid-template-columns:repeat(3,12px);gap:3px;flex:none}
-.gr .pel i{width:12px;height:10px;border-radius:50%;background:var(--c)}
-.gr .pel i:nth-child(2n){border-radius:45% 55% 50% 50%;transform:rotate(25deg)}
-.gr b{font:800 20px/1 var(--head);display:block}
-.gr span{font-size:13px;color:var(--muted)}
 .lite-ph{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
 .lite-ph img{border-radius:var(--r);aspect-ratio:4/3;object-fit:cover;width:100%}
 .lite-ph img:first-child{grid-column:1/-1;aspect-ratio:16/9}
@@ -276,7 +270,7 @@ dialog.lb p{color:var(--muted);font-size:15px;margin:0 0 14px}
   .serv{grid-template-columns:minmax(0,1fr)}
   .park-row{grid-template-columns:repeat(2,minmax(0,1fr))}
   .steps,.tech{grid-template-columns:minmax(0,1fr)}
-  .adv,.gran{grid-template-columns:minmax(0,1fr)}
+  .adv{grid-template-columns:minmax(0,1fr)}
   .draw .tc{grid-template-columns:minmax(0,1fr)}
   .opts{grid-template-columns:minmax(0,1fr)}
   .cont .grid{grid-template-columns:minmax(0,1fr)}
@@ -287,7 +281,7 @@ dialog.lb p{color:var(--muted);font-size:15px;margin:0 0 14px}
   *,*::before,*::after{transition:none!important;animation:none!important}
 }
 </style>
-<script src="theme.js"></script><link rel="stylesheet" href="theme.css"><link rel="stylesheet" href="design.css?v=4"></head>
+<script src="theme.js"></script><link rel="stylesheet" href="theme.css"><link rel="stylesheet" href="design.css?v=5"></head>
 <body>
 
 <header class="hdr">
@@ -450,7 +444,7 @@ dialog.lb p{color:var(--muted);font-size:15px;margin:0 0 14px}
           <li>Литьё на пресс-формах клиента</li>
           <li>Сырьё в первичной и во вторичной форме</li>
         </ul>
-        <div class="gran">
+        <div class="gran" id="materials" role="group" aria-label="Материалы для литья">
           <div class="gr"><div><b>PP</b><span>полипропилен</span></div></div>
           <div class="gr"><div><b>PE</b><span>полиэтилен</span></div></div>
           <div class="gr"><div><b>PMMA</b><span>акрил, оргстекло</span></div></div>
